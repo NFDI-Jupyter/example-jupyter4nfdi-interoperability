@@ -1,7 +1,7 @@
 version: 1
 project:
   title: Cross-domain interoperability with Jupyter4NFDI
-  github: https://github.com/NFDI-Jupyter/learn-jupyter4nfdi-interoperability
+  github: https://github.com/NFDI-Jupyter/example-jupyter4nfdi-interoperability
   license: CC-BY-4.0
 
   authors:
@@ -15,7 +15,7 @@ project:
   # In-page execution (the "power" button at the top of the page) using Thebe
   jupyter:
     binder:
-      repo: NFDI-Jupyter/learn-jupyter4nfdi-interoperability
+      repo: NFDI-Jupyter/example-jupyter4nfdi-interoperability
       provider: github
       ref: main
 
