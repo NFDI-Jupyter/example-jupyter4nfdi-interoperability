@@ -2,5 +2,25 @@
   <img src="Jupyter4NFDI-top.png" alt="Jupyter4NFDI" width="450">
 </p>
 
-# training-materials-template
-A template for creating training materials for Jupyter4NFDI.  This work is supported by the DFG project no. 521453681. 
+# Cross-domain interoperability with Jupyter4NFDI
+
+This repository is an example of computationally reproducible content that can be run on Jupyter4NFDI infrastructure.
+
+The content introduces the [Cross-Domain Interoperability Framework (CDIF)](https://cross-domain-interoperability-framework.github.io/cdifbook/) and demonstrates how data can be described using metadata standards to support interoperability and reuse across research domains. It combines explanatory material, sample data and executable Jupyter notebooks.
+
+This repository is part of a curated set of use cases developed by Jupyter4NFDI to demonstrate how computationally reproducible research and educational content can be made openly available, executable and reusable.
+
+## Access and execute the content
+
+- [Online materials](https://nfdi-jupyter.github.io/learn-jupyter4nfdi-interoperability/) – browse the content as a Jupyter Book.
+- [Jupyter4NFDI](https://hub.nfdi-jupyter.de/v2/gh/NFDI-Jupyter/example-jupyter4nfdi-interoperability/HEAD?system=deNBI-Cloud&flavor=m1) – launch the repository in Jupyter4NFDI (requires login).
+
+## Resources
+
+- [Jupyter4NFDI](https://nfdi-jupyter.de/)
+- [Cross-Domain Interoperability Framework (CDIF)](https://cross-domain-interoperability-framework.github.io/cdifbook/)
+- [CDIF GitHub organisation](https://github.com/Cross-Domain-Interoperability-Framework)
+
+## Acknowledgements
+
+This work is supported by Jupyter4NFDI as part of Base4NFDI (DFG project no. 521453681).
