@@ -10,10 +10,7 @@ project:
 
   toc:
     - file: notebooks/01_introduction.ipynb
-    - file: notebooks/02_describe_your_dataset
-    - file: notebooks/03_what_does_this_code_mean
-    - file: notebooks/04_make_two_datasets_work_together
-    - file: notebooks/05_optional_going_further_towards_cdif
+    - file: notebooks/02_describe_dataset.ipynb
 
   # In-page execution (the "power" button at the top of the page) using Thebe
   jupyter:
