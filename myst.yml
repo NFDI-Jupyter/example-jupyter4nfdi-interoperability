@@ -9,8 +9,8 @@ project:
       orcid: https://orcid.org/0000-0001-8418-6735
 
   toc:
-    - file: notebooks/01_introduction.ipynb
-    - file: notebooks/02_describe_dataset.ipynb
+    - file: modules/01_introduction.ipynb
+    - file: modules/02_describe_dataset.ipynb
 
   # In-page execution (the "power" button at the top of the page) using Thebe
   jupyter:
