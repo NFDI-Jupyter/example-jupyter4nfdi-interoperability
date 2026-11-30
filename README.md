@@ -1,5 +1,5 @@
 [![Try it in Jupyter4NFDI](https://img.shields.io/badge/Run%20in-Jupyter4NFDI-blue?logo=jupyter)](https://hub.nfdi-jupyter.de/v2/gh/NFDI-Jupyter/example-jupyter4nfdi-interoperability/HEAD?system=deNBI-Cloud&flavor=m1)
-[![Runs on Jupyter4NFDI]](https://github.com/NFDI-Jupyter/example-jupyter4nfdi-interoperability/actions/workflows/jupyter4nfdi.yml/badge.svg)](https://github.com/NFDI-Jupyter/example-jupyter4nfdi-interoperability/actions/workflows/jupyter4nfdi.yml)
+[![Runs on Jupyter4NFDI](https://github.com/NFDI-Jupyter/example-jupyter4nfdi-interoperability/actions/workflows/jupyter4nfdi.yml/badge.svg)](https://github.com/NFDI-Jupyter/example-jupyter4nfdi-interoperability/actions/workflows/jupyter4nfdi.yml)
 
 <p align="center">
   <img src="Jupyter4NFDI-top.png" alt="Jupyter4NFDI" width="450">
