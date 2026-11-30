@@ -9,7 +9,7 @@ project:
       orcid: https://orcid.org/0000-0001-8418-6735
 
   toc:
-    - file: notebooks/01_why_interoperability_matters
+    - file: notebooks/01_introduction.ipynb
     - file: notebooks/02_describe_your_dataset
     - file: notebooks/03_what_does_this_code_mean
     - file: notebooks/04_make_two_datasets_work_together
