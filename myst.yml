@@ -11,6 +11,8 @@ project:
   toc:
     - file: modules/01_introduction.ipynb
     - file: modules/02_describe_dataset.ipynb
+    - file: modules/03_coded_data.ipynb
+    - file: modules/04_make_two_datasets_work_together.ipynb
 
   # In-page execution (the "power" button at the top of the page) using Thebe
   jupyter:
